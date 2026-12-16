@@ -1,0 +1,53 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--am:#f5b301;--bg:#121212;--card:#1d1d1d;--tx:#f5f5f5;--mu:#aaa}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:Poppins,sans-serif}
+header{text-align:center;padding:16px;background:#000;border-bottom:4px solid var(--am)}
+header img{width:min(340px,90%)}
+#status{font-weight:600}
+.container{display:grid;grid-template-columns:2fr 1fr;gap:16px;max-width:1100px;margin:auto;padding:16px;align-items:start}
+@media(max-width:768px){.container{grid-template-columns:1fr}}
+h2{font-family:Oswald,sans-serif;color:var(--am);margin:8px 0;text-transform:uppercase}
+input,select,textarea{width:100%;padding:11px;margin:4px 0 10px;border:1px solid #444;border-radius:8px;background:#000;color:var(--tx);font:inherit}
+button{background:var(--am);color:#000;border:0;border-radius:8px;padding:11px 16px;font:600 .95rem Poppins,sans-serif;cursor:pointer}
+button:disabled{background:#555;color:#bbb;cursor:not-allowed}
+.sec{background:#333;color:var(--tx)}
+#filtros{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+#filtros button:not(.ativo){background:#333;color:var(--tx)}
+.lanche,aside,section,.promo{background:var(--card);border:1px solid #333;border-radius:12px;padding:14px;margin-bottom:12px}
+.lanche{display:flex;gap:12px;align-items:center}
+.lanche.fora{opacity:.45}
+.lanche .info{flex:1;min-width:0}
+.lanche p,small{color:var(--mu);font-size:.82rem}
+.lanche img{width:84px;height:84px;object-fit:cover;border-radius:8px}
+.preco{color:var(--am);font-weight:600;display:block;margin:4px 0}
+.promo{border-left:6px solid var(--am)}
+#itens{list-style:none;margin-bottom:10px}
+#itens li{display:flex;gap:6px;border-bottom:1px solid #333;padding:8px 0;align-items:center}
+#itens li div{flex:1}
+#itens button{padding:5px 9px}
+.total{font-size:1.2rem;margin:4px 0 12px}
+aside>button,dialog form>button,#campoTroco+div+button{width:100%;margin-top:8px}
+section button{margin-top:8px}
+dialog{margin:auto;width:min(460px,94vw);max-height:90vh;background:var(--card);color:var(--tx);border:1px solid var(--am);border-radius:12px;padding:18px}
+dialog::backdrop{background:#000b}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chips label{background:#000;padding:6px 10px;border-radius:20px;font-size:.85rem}
+.chips input{width:auto;margin:0 6px 0 0;accent-color:var(--am)}
+#carrinho{position:fixed;right:16px;bottom:16px;background:var(--am);color:#000;padding:12px 18px;border-radius:30px;font-weight:600;text-decoration:none}
+footer{text-align:center;padding:24px 16px 90px;color:var(--mu);font-size:.85rem}
+footer a{color:var(--am)}
+.toast{position:fixed;left:50%;top:16px;transform:translateX(-50%);background:#fff;color:#000;padding:10px 18px;border-radius:30px;font-weight:600;z-index:99;box-shadow:0 4px 14px #0008}
+[hidden]{display:none!important}
+
+/* Pensão da Lú: creme e laranja */
+:root{--am:#e06a2c;--bg:#f3e4cf;--card:#fffaf2;--tx:#3a2418;--mu:#7d6555}
+header{background:var(--card)}
+header img{width:110px;border-radius:50%}
+header h1{font-family:Lobster,cursive;color:var(--am);font-weight:400;font-size:2.2rem}
+h2{font-family:Lobster,cursive;text-transform:none;font-weight:400;font-size:1.7rem}
+input,select,textarea,.chips label{background:#fff;border:1px solid #e3cdb4}
+button,#carrinho{color:#fff}
+.sec,#filtros button:not(.ativo),nav button:not(.ativo){background:#ecdcc6;color:var(--tx)}
+.lanche,aside,section,#itens li{border-color:#ead6bd}
+.precos{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}

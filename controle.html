@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Pensão da Lú - Painel</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Lobster&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>main{max-width:600px;margin:auto;padding:16px}.precos input{flex:1;width:40%}.linha{display:flex;gap:8px;align-items:center;margin-bottom:6px}.linha input{margin:0}.linha input[type=checkbox],label input[type=checkbox]{width:22px;height:22px}button{margin:4px 0}</style>
+</head>
+<body>
+<main>
+<h2>Painel da Lú</h2>
+<form id="login"><label>Senha<input type="password" id="senha" required></label><button>Entrar</button></form>
+<div id="painel" hidden>
+  <section><h3 id="loja"></h3><button id="abrir">🟢 Abrir</button> <button id="fechar" class="sec">🔴 Fechar</button><p>Pedidos de hoje: <b id="hoje"></b></p></section>
+  <section><h2>1. Comida de hoje</h2><datalist id="salvos"></datalist><div id="pratos"></div><button id="mais" class="sec">+ Outro prato</button>
+    <label>Acompanhamentos (um por linha)<textarea id="acomp" rows="5"></textarea></label>
+    <h3>Espetinhos que tem hoje</h3><div id="esp"></div>
+    <button id="publicar">✅ Publicar cardápio de hoje</button></section>
+  <details><summary>Adicionais e bairros (mudam pouco)</summary>
+    <section><h3>Adicionais</h3><div id="ex"></div><button class="sec" id="novoEx">+ Adicional</button></section>
+    <section><h3>Bairros e taxas</h3><div id="bai"></div><button class="sec" id="novoBai">+ Bairro</button></section>
+    <button id="salvarFixos">Salvar adicionais e bairros</button>
+  </details>
+</div>
+</main>
+<script src="config.js"></script><script src="comum.js"></script><script src="controle.js"></script>
+</body>
+</html>

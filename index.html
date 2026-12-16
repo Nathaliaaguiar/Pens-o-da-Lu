@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pensão da Lú - Cardápio do dia</title>
+<meta name="theme-color" content="#e06a2c">
+<link rel="icon" href="img/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Lobster&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><img src="img/logo.png" alt=""><h1>Pensão da Lú</h1><div id="status">Carregando...</div></header>
+<div class="container">
+<main>
+  <h2 id="titulo"></h2>
+  <div id="pratos"></div>
+  <h2>Espetinhos</h2><div id="espetinhos"></div>
+  <h2>Adicionais</h2><section id="extras"></section>
+</main>
+<aside id="pedido">
+  <h2>Seu pedido</h2>
+  <ul id="itens"></ul>
+  <label>Bairro<select id="bairro"></select></label>
+  <p>Subtotal: <b id="subtotal"></b></p><p>Entrega: <b id="taxa"></b></p><p class="total">Total: <b id="total"></b></p>
+  <button id="finalizar">Finalizar pedido</button>
+</aside>
+</div>
+<footer></footer>
+<a id="carrinho" href="#pedido">🛒 <span id="contador">0</span></a>
+
+<dialog id="dItem"><form method="dialog">
+  <h2 id="itemNome"></h2>
+  <div id="itemOpcoes"></div>
+  <label>Observações<textarea id="itemObs" placeholder="Ex: sem cebola"></textarea></label>
+  <button value="ok">Adicionar</button><button value="nao" class="sec">Cancelar</button>
+</form></dialog>
+
+<dialog id="dFim"><form id="fFim">
+  <h2>Confirmar pedido</h2><p id="resumo"></p>
+  <label>Nome<input id="nome" required></label>
+  <div id="campoEndereco"><label>Endereço<input id="endereco" required></label><label>Referência<input id="complemento"></label></div>
+  <label>Pagamento<select id="pagamento"><option>Dinheiro</option><option>PIX</option><option>Cartão de crédito</option><option>Cartão de débito</option></select></label>
+  <label>Troco para quanto? (se for dinheiro)<input id="troco" type="number" step="0.01" min="0"></label>
+  <button>Enviar pelo WhatsApp</button><button type="button" class="sec" onclick="dFim.close()">Voltar</button>
+</form></dialog>
+<script src="config.js"></script><script src="comum.js"></script><script src="script.js"></script>
+</body>
+</html>
